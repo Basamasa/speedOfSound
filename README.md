@@ -1,3 +1,5 @@
+
+
 # Sound of speed
 A feedback metronome app for heart rate target zone, developed for Apple Watch and iPhone with Swift and SwiftUI. The application is used to study the influence of the metronome sound on keeping the heart rate zone while running with a feedback application.
 
@@ -96,6 +98,6 @@ Data That Are Collected
 
 ## How to build
 
-- Clone the repo and run MetronomeZones.xcodeproj
+- Clone the repo and run SpeedOfSound.xcodeproj
 - Change team and bundle identifier when necessary
 - Make sure Apple Watch and iOS have same bundle identifier
